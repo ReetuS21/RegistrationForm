@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Form </title>
+    <link rel="stylesheet"href="styleing.css">
+</head>
+
+<body>
+
+
+   <h1>Registration form</h1>
+    <form action="/action">
+        
+    
+        <div>
+        <label for="First Name">First Name:</label>
+        <input type="text" placeholder="Enter First Name" id="First Name"> 
+        </div>
+
+        <div>
+        <label for="Last Name">Last Name:</label>
+       <input typ="text" placeholder="Enter Name"id="Last Name">
+        </div>
+
+        <div>
+       <label for="email">Email:</label>
+       <input type="email" placeholder="Enter email" id="email">
+        </div>
+
+        <div>
+       <label for="password">password:</label>
+       <input type="password"placeholder="enter password" id="password">
+        </div>
+
+        <div>
+            <label >Gender:</label>
+        
+            <input type="radio" name="gender" value="Female"> Female
+             <input type="radio" name="gender"value="male"> Male
+              <input type="radio" name="gender" value="Other" >Other
+        </div>
+
+        <div>
+            <label for="age">Age:</label>
+            <input type="number" placeholder="enter a age" id="age">
+        </div>
+        <div>
+            <label>preference:</label>
+            <input type="checkbox" name="preference"value="Web devloper">web devloper
+            <input type="checkbox" name="preference"value="Graphic desginer">Graphic desginer
+            
+        </div>
+
+        <div class="occupation" >
+            <label for="Occupation">Occupation:</label>
+            <select name="Occupation"id="Occupation">
+         <option value="Student">Student</option>
+            <option value="Employee">Employee</option>
+            </select>
+        
+        </div>
+<div>
+        <label for="bio">Bio:</label>
+            <textarea placeholder="share fev line about yourself!"id="bio"></textarea>
+</div> 
+<div class="buttons">
+            <button>submit</button> 
+            <button type="reset">Reset</button>
+        </div>
+    </form>
+
+</body>
+</html>

@@ -1,0 +1,44 @@
+
+body{
+    background-color: #fce4ec;
+    
+}
+
+form{
+    background-color: #ffffff;
+    border: 2px solid #ad1457;
+    padding: 30px;
+    width: 380px;
+    border-radius: 50px;
+    margin-left: 280px;
+    text-align: center;
+
+
+    
+}
+input{
+    margin: 10px;
+}
+label{
+    color: #6a1b9a;
+
+}
+h1{
+    text-align: center;
+    border:solid 2px #a84f6b;
+    padding: 10px;
+    width:300px ;
+    margin-left: 500px;
+
+}
+
+
+#bio { margin-top: 25px;}
+
+.occupation{
+    margin-top: 20px;
+}
+
+.buttons{
+    margin-top: 20px;
+}
